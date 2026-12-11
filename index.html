@@ -297,6 +297,54 @@
             margin-top: 0.5rem;
         }
 
+        .publication-venue a,
+        .presentation-venue a {
+            color: var(--accent);
+            text-decoration: none;
+            font-style: normal;
+        }
+
+        .publication-venue a:hover,
+        .presentation-venue a:hover {
+            text-decoration: underline;
+        }
+
+        .subsection-title {
+            color: var(--primary);
+            margin: 2.5rem 0 1rem;
+            font-size: 1.15rem;
+            font-weight: 600;
+        }
+
+        .subsection-title:first-of-type {
+            margin-top: 0;
+        }
+
+        .presentation-role {
+            color: var(--accent);
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin-bottom: 0.2rem;
+        }
+
+        .reviewer-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
+
+        .reviewer-list span {
+            background: white;
+            border: 1px solid var(--border);
+            color: var(--primary);
+            padding: 0.4rem 0.9rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
         /* Presentations */
         .presentations-list {
             display: flex;
@@ -440,7 +488,7 @@
         <div class="hero-container">
             <div class="hero-content">
                 <h1>Indrajit Ghosh, Ph.D.</h1>
-                <p class="title">Advisor - Statistics</p>
+                <p class="title">Senior Advisor – Statistics</p>
                 <p class="affiliation">Eli Lilly and Company, Indianapolis, IN</p>
                 <p>
                     I am a statistician specializing in developing novel statistical methodologies for clinical trials.
@@ -448,8 +496,10 @@
                     particularly in immunology and inflammation therapeutic areas.
                 </p>
                 <div class="research-interests">
-                    <span>External Borrowing</span>
+                    <span>Bayesian Dynamic Borrowing</span>
+                    <span>Clinical Trial Design</span>
                     <span>Clinical Trial Simulations</span>
+                    <span>Missing Data Methods</span>
                     <span>Density Estimation</span>
                     <span>Predictive Modeling</span>
                     <span>Bayesian Statistics</span>
@@ -457,6 +507,7 @@
                 <div class="contact-links">
                     <a href="mailto:ghosh_indrajit@lilly.com">📧 Email</a>
                     <a href="https://scholar.google.com/citations?user=kyzdfkYAAAAJ" target="_blank">📚 Google Scholar</a>
+                    <a href="https://orcid.org/0000-0003-2125-9030" target="_blank">🆔 ORCID</a>
                     <a href="https://www.linkedin.com/in/indrajit-ghosh-176868126/" target="_blank">💼 LinkedIn</a>
                 </div>
             </div>
@@ -508,13 +559,13 @@
                     <div class="timeline-date">Sep 2022 – Present</div>
                     <div class="timeline-content">
                         <h3>Eli Lilly and Company</h3>
-                        <h4>Advisor - Statistics</h4>
+                        <h4>Senior Advisor – Statistics (Sep 2026 – Present)<br>Advisor – Statistics (Sep 2022 – Sep 2026)</h4>
                         <ul>
                             <li>Innovate novel statistical techniques to address complex questions in clinical trials</li>
-                            <li>Design and analyze clinical data to maintain accuracy and study integrity</li>
-                            <li>Author and review Statistical Analysis Plans (SAP), protocols, and blinding plans</li>
-                            <li>Consult with statisticians on validity of methods used in trials</li>
-                            <li>Mentor new talents in the pharmaceutical industry</li>
+                            <li>Design and analyze clinical data to maintain accuracy and study integrity; communicate complex results cross-functionally</li>
+                            <li>Author Statistical Analysis Plans (SAPs), protocols, and blinding/unblinding plans to meet regulatory requirements</li>
+                            <li>Consult with statisticians on the validity of methods used in trials</li>
+                            <li>Help hire and mentor new talent in the pharmaceutical industry</li>
                         </ul>
                     </div>
                 </div>
@@ -523,7 +574,7 @@
                     <div class="timeline-content">
                         <h3>General Motors</h3>
                         <h4>Co-op - Manufacturing Special Algorithms</h4>
-                        <p>Project: Detecting causes for ghost alarm in GM paint shop</p>
+                        <p>Project: Detecting causes for ghost alarms in the GM paint shop</p>
                     </div>
                 </div>
                 <div class="timeline-item">
@@ -547,7 +598,7 @@
                     <div class="timeline-content">
                         <h3>Texas A&M University</h3>
                         <h4>Graduate Assistant</h4>
-                        <p>Teaching and research assistant in the Department of Statistics</p>
+                        <p>Taught statistical methodology (STAT 302) and worked as a research assistant in the Department of Statistics</p>
                     </div>
                 </div>
             </div>
@@ -558,36 +609,66 @@
     <section id="publications">
         <div class="section-container">
             <h2 class="section-title">Publications</h2>
+            <h3 class="subsection-title">Published</h3>
             <div class="publications-list">
                 <div class="publication">
-                    <p class="publication-title">Statistical optimality and stability of tangent transform algorithms in logit models</p>
-                    <p class="publication-authors"><strong>Ghosh I.</strong>, Bhattacharya A., Pati D.</p>
-                    <p class="publication-venue">Journal of Machine Learning Research, 2022</p>
+                    <p class="publication-title">Efficacy and safety of venanprubart, a BTLA agonist antibody, in patients with active systemic lupus erythematosus</p>
+                    <p class="publication-authors"><strong>Ghosh I.</strong>, Sweeney S.E., Moser B., Ferrante A., Witcher J.W., Munoz-Briones J., Chang C.-Y., Linnik M.D., Vendel A.C.</p>
+                    <p class="publication-venue">EULAR Rheumatology Open, 2026, 2(2):100116 · <a href="https://doi.org/10.1016/j.ero.2025.12.017" target="_blank">DOI</a></p>
+                </div>
+                <div class="publication">
+                    <p class="publication-title">Prevalence of elder abuse among community-dwelling older adults in South Asia: a systematic review and meta-analysis</p>
+                    <p class="publication-authors">Shrestha A., <strong>Ghosh I.</strong>, Sapkota K.P., Karmacharya I., Danquah A., Shelawala N., Gorman E.F., Ghimire S.</p>
+                    <p class="publication-venue">BMC Public Health, 2026, 26(1) · <a href="https://doi.org/10.1186/s12889-026-27920-1" target="_blank">DOI</a></p>
                 </div>
                 <div class="publication">
                     <p class="publication-title">Safety, Tolerability, Pharmacokinetics, and Immunogenicity of a BTLA Agonist Antibody (Venanprubart) in Healthy Participants, Patients with Systemic Lupus Erythematosus, and Patients with Psoriasis: Results From Three Phase 1 Studies</p>
-                    <p class="publication-authors">Vendel A., Benichou O., Chang C-Y., Datta G., Ferrante A., <strong>Ghosh I.</strong>, Moser B., Sweeney S., Witcher J., Linnik M.</p>
-                    <p class="publication-venue">Clinical Pharmacology in Drug Development, 2026</p>
+                    <p class="publication-authors">Vendel A.C., Benichou O., Chang C.-Y., Datta G., Ferrante A., <strong>Ghosh I.</strong>, Moser B.A., Sweeney S.E., Witcher J., Linnik M.D.</p>
+                    <p class="publication-venue">Clinical Pharmacology in Drug Development, 2026, 15(1):e70014 · <a href="https://doi.org/10.1002/cpdd.70014" target="_blank">DOI</a></p>
                 </div>
                 <div class="publication">
-                    <p class="publication-title">Efficacy and safety of venanprubart, a BTLA agonist antibody, in patients with active systemic lupus erythematosus</p>
-                    <p class="publication-authors"><strong>Ghosh I.</strong>, Sweeney S., Moser B., Vendel A., Ferrante A., Witcher J., Munoz-Briones J., Chang C-Y., Linnik M., Vendel A.</p>
-                    <p class="publication-venue">Eular Rheumatology Open, 2026</p>
+                    <p class="publication-title">Statistical optimality and stability of tangent transform algorithms in logit models</p>
+                    <p class="publication-authors"><strong>Ghosh I.</strong>, Bhattacharya A., Pati D.</p>
+                    <p class="publication-venue">Journal of Machine Learning Research, 2022, 23(184):1–42 · <a href="https://www.jmlr.org/papers/v23/21-0190.html" target="_blank">Paper</a></p>
                 </div>
+            </div>
+
+            <h3 class="subsection-title">Under Review</h3>
+            <div class="publications-list">
                 <div class="publication">
-                    <p class="publication-title">Systematic Review and Meta-Analysis of Prevalence of Domestic Elder Abuse in South Asia</p>
-                    <p class="publication-authors">Shrestha A., Sapkota K., Karmacharya I., <strong>Ghosh I.</strong>, Danquah A., Shelawala N., Gorman E., Ghimire S.</p>
-                    <p class="publication-venue">Submitted to BMC Systematic Reviews</p>
+                    <p class="publication-title">Bayesian time-to-event density regression with application to high dimensional data</p>
+                    <p class="publication-authors">Maity A.K., Pati D., <strong>Ghosh I.</strong>, Mallick B.K.</p>
+                    <p class="publication-venue">Submitted to Journal of the Royal Statistical Society: Series C, December 2026 · <a href="https://arxiv.org/abs/2612.12402" target="_blank">arXiv</a></p>
                     <span class="publication-status">Under Review</span>
                 </div>
                 <div class="publication">
-                    <p class="publication-title">Estimation of Treatment-Effect through Prediction of Missing Outcomes using Historical Control Data</p>
-                    <p class="publication-authors">Li J., <strong>Ghosh I.</strong>, Sonksen M., Song J.</p>
+                    <p class="publication-title">Finite-rank logistic Gaussian processes with exact likelihood for conditional density estimation</p>
+                    <p class="publication-authors">Kim J., <strong>Ghosh I.</strong>, Pati D., Bandyopadhyay D.</p>
+                    <p class="publication-venue">Submitted to Journal of the American Statistical Association (Theory and Methods), October 2026 · <a href="https://arxiv.org/abs/2610.09452" target="_blank">arXiv</a></p>
+                    <span class="publication-status">Under Review</span>
+                </div>
+            </div>
+
+            <h3 class="subsection-title">In Preparation</h3>
+            <div class="publications-list">
+                <div class="publication">
+                    <p class="publication-title">ADMISpecT: Historical borrowing using an adaptive mixture prior with study-specific tempering</p>
+                    <p class="publication-authors"><strong>Ghosh I.</strong>, Friede T., Mukherjee A.</p>
                     <span class="publication-status">In Preparation</span>
                 </div>
                 <div class="publication">
-                    <p class="publication-title">Conditional density estimation in high dimension with application in neuroimaging data</p>
-                    <p class="publication-authors"><strong>Ghosh I.</strong>, Kim J., Pati D., Bandyopadhyay D.</p>
+                    <p class="publication-title">A bias-reduced selection model for a sparse binary endpoint with outcome-dependent dropout: identification from shadow variables and recorded discontinuation reasons</p>
+                    <p class="publication-authors"><strong>Ghosh I.</strong>, Maity A.K., Pradhan V.</p>
+                    <span class="publication-status">In Preparation</span>
+                </div>
+                <div class="publication">
+                    <p class="publication-title">Gaussian process network meta-analysis for binary longitudinal endpoints with heterogeneous reporting timepoints</p>
+                    <p class="publication-authors"><strong>Ghosh I.</strong></p>
+                    <span class="publication-status">In Preparation</span>
+                </div>
+                <div class="publication">
+                    <p class="publication-title">Estimation of treatment-effect through prediction of missing outcomes using historical control data</p>
+                    <p class="publication-authors">Li J., <strong>Ghosh I.</strong>, Sonksen M., Song J.</p>
                     <span class="publication-status">In Preparation</span>
                 </div>
             </div>
@@ -599,46 +680,91 @@
         <div class="section-container">
             <h2 class="section-title">Presentations & Service</h2>
 
-            <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.1rem;">Invited Sessions</h3>
-            <div class="presentations-list" style="margin-bottom: 2rem;">
+            <h3 class="subsection-title">Session Chair and Organizer</h3>
+            <div class="presentations-list">
                 <div class="presentation">
-                    <p class="presentation-title">Chaired session: Borrowing control information from historical studies in clinical trials</p>
-                    <p class="presentation-venue">MBSW 2025</p>
+                    <p class="presentation-role">Session Chair</p>
+                    <p class="presentation-title">Robust and Semi-Parametric Methods for Causal Inference</p>
+                    <p class="presentation-venue">ENAR 2026 Spring Meeting, Indianapolis, IN</p>
+                    <p class="presentation-date">March 2026</p>
+                </div>
+                <div class="presentation">
+                    <p class="presentation-role">Session Co-Organizer and Co-Chair</p>
+                    <p class="presentation-title">Adaptive Bayesian Methods for Dose Finding and Evidence Borrowing</p>
+                    <p class="presentation-venue">Midwest Biopharmaceutical Statistics Workshop (MBSW), Clinical track, Carmel, IN</p>
+                    <p class="presentation-date">May 2026</p>
+                </div>
+                <div class="presentation">
+                    <p class="presentation-role">Session Organizer and Chair</p>
+                    <p class="presentation-title">Borrowing Control Information from Historical Studies in Clinical Trials</p>
+                    <p class="presentation-venue">Midwest Biopharmaceutical Statistics Workshop (MBSW), Clinical track</p>
+                    <p class="presentation-date">May 2025</p>
                 </div>
             </div>
 
-            <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.1rem;">Conference Presentations</h3>
-            <div class="presentations-list" style="margin-bottom: 2rem;">
+            <h3 class="subsection-title">Conference Presentations</h3>
+            <div class="presentations-list">
                 <div class="presentation">
-                    <p class="presentation-title">Using Summary Level External Data to Borrow in a Single Arm Trial</p>
-                    <p class="presentation-venue">Global Statistical Conference 2025, Eli Lilly and Company</p>
-                    <p class="presentation-date">June 2025</p>
+                    <p class="presentation-role">Poster</p>
+                    <p class="presentation-title">ADMISpecT: Adaptive Mixture Prior with Study-Specific Tempering</p>
+                    <p class="presentation-venue">ASA Biopharmaceutical Section Regulatory-Industry Statistics Workshop (RISW), Rockville, MD</p>
+                    <p class="presentation-date">September 2026</p>
                 </div>
                 <div class="presentation">
+                    <p class="presentation-role">Invited Talk</p>
+                    <p class="presentation-title">A Bayesian Adaptive Enrichment Design for Single-Arm Phase II Trials with Historical Control</p>
+                    <p class="presentation-venue">Parallel session (with K. Chen et al.), ASA Biopharmaceutical RISW, Rockville, MD</p>
+                    <p class="presentation-date">September 2026</p>
+                </div>
+                <div class="presentation">
+                    <p class="presentation-role">Poster</p>
+                    <p class="presentation-title">Estimation of Treatment-Effect through Prediction of Missing Outcomes using Historical Control Data in Over-Dispersed Count Data Models</p>
+                    <p class="presentation-venue">Joint Statistical Meetings (JSM), Boston, MA · presented by J. Li (with M. Sonksen, J. Song)</p>
+                    <p class="presentation-date">August 2026</p>
+                </div>
+                <div class="presentation">
+                    <p class="presentation-role">Contributed Talk</p>
+                    <p class="presentation-title">Beyond the Average Patient: Marginal Treatment Effects in Clinical Trials with Nonignorable Missing Data</p>
+                    <p class="presentation-venue">ENAR 2026 Spring Meeting, Indianapolis, IN</p>
+                    <p class="presentation-date">March 2026</p>
+                </div>
+                <div class="presentation">
+                    <p class="presentation-role">Talk</p>
                     <p class="presentation-title">On Convergence of EM Updates in Tangent Transformation Approach</p>
-                    <p class="presentation-venue">Joint Statistical Meetings (JSM 2019), Denver, Colorado</p>
+                    <p class="presentation-venue">Joint Statistical Meetings (JSM 2019), Denver, CO</p>
                     <p class="presentation-date">July 2019</p>
                 </div>
                 <div class="presentation">
+                    <p class="presentation-role">Talk</p>
                     <p class="presentation-title">Expressing Decision Trees using a Shallow ReLU Network</p>
-                    <p class="presentation-venue">AFRL Mathematical Modeling and Optimization Institute, Shalimar, Florida</p>
+                    <p class="presentation-venue">AFRL Mathematical Modeling and Optimization Institute, Shalimar, FL</p>
                     <p class="presentation-date">August 2018</p>
+                </div>
+                <div class="presentation">
+                    <p class="presentation-role">Talk</p>
+                    <p class="presentation-title">An Introduction to Negative Hypergeometric Distribution and Its Application</p>
+                    <p class="presentation-venue">Annual Symposium on Statistics, St. Xavier's College, Kolkata, India</p>
+                    <p class="presentation-date">March 2014</p>
                 </div>
             </div>
 
-            <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.1rem;">Academic Service</h3>
+            <h3 class="subsection-title">Journal Reviewer</h3>
+            <div class="reviewer-list">
+                <span>BMC Cancer</span>
+                <span>Contemporary Clinical Trials</span>
+                <span>PLOS ONE</span>
+                <span>Sankhya B</span>
+            </div>
+
+            <h3 class="subsection-title">Leadership</h3>
             <div class="presentations-list">
                 <div class="presentation">
-                    <p class="presentation-title">Journal Reviewer</p>
-                    <p class="presentation-venue">BMC Cancer, Contemporary Clinical Trials, Sankhya B, PLOS One</p>
+                    <p class="presentation-title">Statistics Graduate Students Association (SGSA), Texas A&amp;M University</p>
+                    <p class="presentation-venue">President (2021–2022) · Vice President (2020–2021) · Social Chair and Secretary (2019–2020)</p>
                 </div>
                 <div class="presentation">
-                    <p class="presentation-title">Organizer, Immunology Statistics Summit 2023</p>
-                    <p class="presentation-venue">Eli Lilly and Company, Indianapolis</p>
-                </div>
-                <div class="presentation">
-                    <p class="presentation-title">President, Statistics Graduate Students Association (2021-2022)</p>
-                    <p class="presentation-venue">Texas A&M University</p>
+                    <p class="presentation-title">Departmental Delegate, Graduate and Professional Student Government (GPSC)</p>
+                    <p class="presentation-venue">Department of Statistics, Texas A&amp;M University</p>
                 </div>
             </div>
         </div>
@@ -660,6 +786,10 @@
                 <div class="contact-card">
                     <h3>📚 Google Scholar</h3>
                     <p><a href="https://scholar.google.com/citations?user=kyzdfkYAAAAJ" target="_blank">View Profile</a></p>
+                </div>
+                <div class="contact-card">
+                    <h3>🆔 ORCID</h3>
+                    <p><a href="https://orcid.org/0000-0003-2125-9030" target="_blank">0000-0003-2125-9030</a></p>
                 </div>
             </div>
         </div>
